@@ -10,4 +10,5 @@ struct Word: Identifiable, Equatable {
     let meaning: String
     let exampleCN: String
     let exampleJP: String
+    let level: Int
 }
