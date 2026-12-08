@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>中国語単語ガチャ</title>
-<meta name="description" content="ガチャで中国語の単語を集める学習アプリ。全110語コレクションを目指そう。簡体字・ピンイン・日本語訳・例文つき。">
+<meta name="description" content="ガチャで中国語の単語を集める学習アプリ。全600語コレクションを目指そう。簡体字・ピンイン・日本語訳・例文つき。">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#b91c1c">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -72,7 +72,7 @@
     <h1>🇨🇳 中国語単語ガチャ</h1>
     <button class="theme-btn" id="themeBtn" type="button">🌙 ダーク</button>
   </header>
-  <p class="howto">「ガチャを引く」を押すと、中国語の単語（HSK初級〜中級程度）が1つランダムで出ます。簡体字・ピンイン・日本語訳・例文つき。全110語のコレクション完成を目指そう。このアプリ版では、集めた単語は端末に保存されます。</p>
+  <p class="howto">「ガチャを引く」を押すと、中国語の単語（HSK初級〜中級程度）が1つランダムで出ます。簡体字・ピンイン・日本語訳・例文つき。全600語のコレクション完成を目指そう。このアプリ版では、集めた単語は端末に保存されます。</p>
 
   <div class="card">
     <button class="draw-btn" id="drawBtn" type="button">🎰 ガチャを引く</button>
@@ -80,16 +80,16 @@
       <p class="empty" style="margin-top:40px;">まだ引いていません。ガチャを引いてみよう。</p>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num" id="statKinds">0</div><div class="lbl">集めた種類 / 110</div></div>
+      <div class="stat"><div class="num" id="statKinds">0</div><div class="lbl">集めた種類 / 600</div></div>
       <div class="stat"><div class="num" id="statDraws">0</div><div class="lbl">引いた回数</div></div>
       <div class="stat"><div class="num" id="statBest">—</div><div class="lbl">ベスト（種類数）</div></div>
     </div>
     <div class="bar"><div id="barFill"></div></div>
-    <div class="complete" id="completeMsg" hidden>🎉 コンプリート！ 全110語を集めました！</div>
+    <div class="complete" id="completeMsg" hidden>🎉 コンプリート！ 全600語を集めました！</div>
   </div>
 
   <div class="card">
-    <h2>📖 コレクション（<span id="kindCount">0</span> / 110 種）</h2>
+    <h2>📖 コレクション（<span id="kindCount">0</span> / 600 種）</h2>
     <div id="collection"><p class="empty">まだ単語を集めていません。</p></div>
     <button class="reset-btn" id="resetBtn" type="button">コレクションをリセット</button>
   </div>
