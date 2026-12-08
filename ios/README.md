@@ -1,7 +1,7 @@
 # 中国語単語ガチャ（iOSアプリ版）
 
 SwiftUI で作ったネイティブiOSアプリの Xcode プロジェクト一式です。
-ミニゲーム集 zhgacha と同じ遊び方・同じ単語データ（全110語）で、コレクションは端末に保存されます。
+ミニゲーム集 zhgacha と同じ遊び方で、単語データはアプリ版で拡張した全600語（HSK1〜3級の全単語）です。コレクションは端末に保存されます。
 
 ## 構成
 
@@ -12,7 +12,7 @@ SwiftUI で作ったネイティブiOSアプリの Xcode プロジェクト一�
 | `ZhgachaApp/ContentView.swift` | メイン画面（ガチャ・カード表示・コレクション） |
 | `ZhgachaApp/GameStore.swift` | 状態管理・UserDefaultsへの保存・中国語の発音再生（AVSpeechSynthesizer） |
 | `ZhgachaApp/Word.swift` | 単語データの型 |
-| `ZhgachaApp/Words.swift` | 単語データ110語（本番zhgachaと同一） |
+| `ZhgachaApp/Words.swift` | 単語データ600語（HSK1〜3全収録・各語に級レベルつき） |
 | `ZhgachaApp/Assets.xcassets` | アイコン（icon-1024.png）・アクセントカラー |
 
 ## Macで開いて実機で動かすまで
