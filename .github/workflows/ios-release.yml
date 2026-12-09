@@ -17,6 +17,9 @@ jobs:
           mkdir -p ~/.appstoreconnect/private_keys
           printf '%s' "$API_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_${API_KEY_ID}.p8
           echo "KEY_PATH=$HOME/.appstoreconnect/private_keys/AuthKey_${API_KEY_ID}.p8" >> "$GITHUB_ENV"
+          wc -c ~/.appstoreconnect/private_keys/AuthKey_${API_KEY_ID}.p8
+          shasum -a 256 ~/.appstoreconnect/private_keys/AuthKey_${API_KEY_ID}.p8 | cut -c1-16
+          grep -c $'\r' ~/.appstoreconnect/private_keys/AuthKey_${API_KEY_ID}.p8 || true
 
       - name: Archive
         env:
