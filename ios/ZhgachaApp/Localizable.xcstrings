@@ -1,0 +1,16 @@
+{
+  "sourceLanguage" : "ja",
+  "strings" : {
+    "中国語単語ガチャ" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中国語単語ガチャ"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

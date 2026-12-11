@@ -1,6 +1,6 @@
 // Words.swift
 // 中国語単語ガチャの単語データ（全600語：HSK1〜3級の全単語）
-// 旧110語は単体ツール「zhwordgacha」内蔵データ由来。追加分はHSK公式級別リストに基づき選定し、訳・例文は自作
+// HSK1〜3級相当の語彙から選定し、訳・例文は全て自作
 
 let zhWords: [Word] = [
     Word(hanzi: "你好", pinyin: "nǐhǎo", meaning: "こんにちは", exampleCN: "你好，很高兴见到你。", exampleJP: "こんにちは、お会いできてうれしいです。", level: 1),
