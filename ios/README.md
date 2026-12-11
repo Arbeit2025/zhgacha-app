@@ -23,15 +23,12 @@ SwiftUI で作ったネイティブiOSアプリの Xcode プロジェクト一�
 3. ターゲット ZhgachaApp の「Signing & Capabilities」で自分の Apple ID のチームを選ぶ（無料の Personal Team でも実機インストールは可能。その場合は7日で期限切れになる）
 4. iPhone を接続して実行（▶）
 
-## App Storeに出すまでの残り
+## App Storeの状況
 
-1. Apple Developer Program への登録（年額 $99、本人の Apple ID・支払い・本人確認が必要）
-2. 上記の署名を有料チームに切り替え
-3. App Store Connect でアプリ情報を登録（説明文・キーワード・スクリーンショット・プライバシー申告。このアプリはデータ収集なし・通信なしなので申告は「データ収集なし」）
-4. Xcode から Archive → App Store Connect へアップロード
-5. 審査提出（通常1〜3日程度）
+- App Store Connect に登録済みで、審査提出まで完了しています（現在の状態は App Store Connect で確認してください）
+- 署名ビルドとアップロードは GitHub Actions の iOS Release ワークフローで行います。手順はそちらのワークフロー定義が正本です
+- このアプリはデータ収集なし・通信なしで、プライバシー申告は「データ収集なし」です
 
 ## 注意
 
-- このプロジェクトは Linux 環境で作成したため、Xcodeでのコンパイル確認は未実施です。最初のビルドで軽微な修正が要る可能性があります。
-- 無料の Personal Team 署名だと、自分のiPhoneに入れて試すことはできますが、App Storeへの提出はできません。
+- 署名なしビルドと署名ビルドの両方で、ビルドが通ることを確認済みです

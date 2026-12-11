@@ -32,15 +32,11 @@
 | `words.json` | 単語データの控え（本体は index.html に内蔵） |
 | `template.html` | index.html の生成元（単語データを差し込む前の型） |
 
-## App Storeへの残り手順
+## App Storeの状況
 
-このPWAは「ホーム画面アプリ」として今日から使えます。App Storeに並べるには、別途次が必要です（このリポジトリの作業だけでは届かない部分）。
-
-1. Apple Developer Programへの登録（年額 $99、本人のApple IDと支払いが必要）
-2. Mac + Xcode 環境（または Capacitor 等で包んでクラウドビルド）
-3. このPWAを Capacitor で包む／または Swift で組み直す
-4. App Store Connect への登録情報（説明文・スクリーンショット・プライバシー申告）
-5. Appleの審査提出
+- iOSアプリ版は App Store Connect に登録済みで、審査提出まで完了しています（現在の状態は App Store Connect で確認してください）
+- 署名ビルドとアップロードは GitHub Actions の iOS Release ワークフローで行います（Mac不要）
+- PWA版は「ホーム画面アプリ」として使えます
 
 ## 単語データについて
 
