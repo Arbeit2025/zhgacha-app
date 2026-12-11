@@ -12,7 +12,7 @@ SwiftUI で作ったネイティブiOSアプリの Xcode プロジェクト一�
 | `ZhgachaApp/ContentView.swift` | メイン画面（ガチャ・カード表示・コレクション） |
 | `ZhgachaApp/GameStore.swift` | 状態管理・UserDefaultsへの保存・中国語の発音再生（AVSpeechSynthesizer） |
 | `ZhgachaApp/Word.swift` | 単語データの型 |
-| `ZhgachaApp/Words.swift` | 単語データ600語（HSK1〜3全収録・各語に級レベルつき） |
+| `ZhgachaApp/Words.swift` | 単語データ600語（HSK1〜3級相当・各語に級レベルつき） |
 | `ZhgachaApp/Assets.xcassets` | アイコン（icon-1024.png）・アクセントカラー |
 | `ZhgachaApp/Localizable.xcstrings` | 言語カタログ（開発言語は日本語） |
 
